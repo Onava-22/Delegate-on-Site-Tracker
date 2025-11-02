@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1500</width>
+    <height>800</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>AVMUN-2024</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QTableWidget" name="disp_table">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>201</y>
+      <width>1481</width>
+      <height>591</height>
+     </rect>
+    </property>
+    <property name="mouseTracking">
+     <bool>false</bool>
+    </property>
+    <column>
+     <property name="text">
+      <string>Full_Name</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Contact_No</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Mail_ID</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Institution</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Affiliation</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Committee</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Portfolio</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Ticket_ID</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Entered</string>
+     </property>
+    </column>
+   </widget>
+   <widget class="QWidget" name="gridLayoutWidget_2">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>50</y>
+      <width>1481</width>
+      <height>148</height>
+     </rect>
+    </property>
+    <layout class="QGridLayout" name="gridLayout_2" columnstretch="1,6,1,6">
+     <item row="0" column="0">
+      <widget class="QRadioButton" name="no_args_radbtn">
+       <property name="text">
+        <string>No Args</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="3">
+      <widget class="QPushButton" name="display_table_btn">
+       <property name="text">
+        <string>Display Table with Current Selected Args</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="2">
+      <widget class="QRadioButton" name="portfolio_radbtn">
+       <property name="text">
+        <string>Portfolio</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="3">
+      <widget class="QComboBox" name="portfolio_combobox"/>
+     </item>
+     <item row="4" column="0">
+      <widget class="QRadioButton" name="mail_radbtn">
+       <property name="text">
+        <string>Mail ID</string>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="0">
+      <widget class="QRadioButton" name="contact_radbtn">
+       <property name="text">
+        <string>Contact No</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="2">
+      <widget class="QPushButton" name="recalibrate_btn">
+       <property name="text">
+        <string>Recalibrate</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="0">
+      <widget class="QRadioButton" name="ticket_id_radbtn">
+       <property name="text">
+        <string>Ticket ID</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="0">
+      <widget class="QRadioButton" name="name_radbtn">
+       <property name="text">
+        <string>Name</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="3">
+      <widget class="QComboBox" name="institution_combobox"/>
+     </item>
+     <item row="3" column="1">
+      <widget class="QLineEdit" name="contact_lineinp"/>
+     </item>
+     <item row="3" column="3">
+      <widget class="QComboBox" name="committee_combobox"/>
+     </item>
+     <item row="3" column="2">
+      <widget class="QRadioButton" name="committee_radbtn">
+       <property name="text">
+        <string>Committee</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QLineEdit" name="name_lineinp"/>
+     </item>
+     <item row="4" column="1">
+      <widget class="QLineEdit" name="mail_lineinp"/>
+     </item>
+     <item row="1" column="3">
+      <widget class="QComboBox" name="affiliation_combobox"/>
+     </item>
+     <item row="1" column="2">
+      <widget class="QRadioButton" name="affiliation_radbtn">
+       <property name="text">
+        <string>Affiliation</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="2">
+      <widget class="QRadioButton" name="institution_radbtn">
+       <property name="text">
+        <string>Institution</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QLineEdit" name="ticket_id_lineinp"/>
+     </item>
+     <item row="0" column="1">
+      <widget class="QPushButton" name="reset_btn">
+       <property name="text">
+        <string>Reset Line Inputs</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+   <widget class="QWidget" name="gridLayoutWidget_3">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>1481</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <layout class="QGridLayout" name="gridLayout_3" columnstretch="1,3,1,1,1,1">
+     <item row="0" column="4">
+      <widget class="QPushButton" name="view_entered_ticket_btn">
+       <property name="text">
+        <string>View Entered</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="3">
+      <widget class="QPushButton" name="not_enter_ticket_btn">
+       <property name="text">
+        <string>Set as Not Entered</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="2">
+      <widget class="QPushButton" name="enter_ticket_btn">
+       <property name="text">
+        <string>Set as Entered</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QLineEdit" name="ticket_entry_lineinp"/>
+     </item>
+     <item row="0" column="5">
+      <widget class="QPushButton" name="view_remaining_ticket_btn">
+       <property name="text">
+        <string>View Not Entered</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="0">
+      <widget class="QLabel" name="enter_ticket_txtlbl">
+       <property name="text">
+        <string>Enter Ticket ID on Entrance</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
